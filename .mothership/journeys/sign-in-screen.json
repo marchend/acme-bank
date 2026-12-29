@@ -1,0 +1,9 @@
+{
+  "name": "sign-in-screen",
+  "demonstrates": "The app launches to the Acme Bank sign-in screen: a Username field, a Password field and a Sign in button, in black on white.",
+  "stories": [],
+  "steps": [
+    {"action": "wait_for_element", "target": "Sign in"},
+    {"action": "screenshot", "label": "sign-in"}
+  ]
+}

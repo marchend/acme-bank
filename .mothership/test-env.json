@@ -1,0 +1,29 @@
+{
+  "version": 1,
+  "platform": "ios",
+  "services": [
+    {
+      "name": "mock-backend",
+      "argv": ["python3", "mock-backend/server.py", "--port", "{{port}}"],
+      "health": "/health",
+      "reset": "/__reset"
+    }
+  ],
+  "app": {
+    "scheme": "AcmeBank",
+    "launchEnv": {"API_BASE_URL": "http://127.0.0.1:{{port:mock-backend}}"},
+    "resetBetweenCases": "relaunch"
+  },
+  "accounts": {
+    "primary": {
+      "describes": "Premier customer, 3 accounts",
+      "mock": true,
+      "defaults": {"username": "demo.user", "password": "acme1001"}
+    },
+    "secondary": {
+      "describes": "Retail customer, 4 accounts",
+      "mock": true,
+      "defaults": {"username": "bankuser.one", "password": "acme1002"}
+    }
+  }
+}

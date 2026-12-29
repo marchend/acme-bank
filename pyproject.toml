@@ -1,0 +1,6 @@
+# The mock backend is plain standard-library Python: there is nothing to
+# install. This file only tells pytest where the tests are, so `pytest` at the
+# repo root runs them and never wanders into the iOS sources.
+[tool.pytest.ini_options]
+testpaths = ["mock-backend/tests"]
+addopts = "-q"

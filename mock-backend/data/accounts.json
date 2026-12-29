@@ -1,0 +1,9 @@
+[
+  {"id": "acct-1", "customerId": "cust-1001", "name": "Unlimited Chequing", "type": "CHEQUING", "last4": "4821", "balanceCents": 428752, "availableCents": 428752, "currency": "USD"},
+  {"id": "acct-2", "customerId": "cust-1001", "name": "High-Interest Savings", "type": "SAVINGS", "last4": "9203", "balanceCents": 1894000, "availableCents": 1894000, "currency": "USD"},
+  {"id": "acct-3", "customerId": "cust-1001", "name": "Platinum Credit Card", "type": "CREDIT", "last4": "1188", "balanceCents": -61234, "availableCents": 938766, "currency": "USD"},
+  {"id": "acct-11", "customerId": "cust-1002", "name": "Everyday Chequing", "type": "CHEQUING", "last4": "3310", "balanceCents": 154288, "availableCents": 154288, "currency": "USD"},
+  {"id": "acct-12", "customerId": "cust-1002", "name": "Rainy Day Savings", "type": "SAVINGS", "last4": "7765", "balanceCents": 612000, "availableCents": 612000, "currency": "USD"},
+  {"id": "acct-13", "customerId": "cust-1002", "name": "Cashback Credit Card", "type": "CREDIT", "last4": "4490", "balanceCents": -24310, "availableCents": 475690, "currency": "USD"},
+  {"id": "acct-14", "customerId": "cust-1002", "name": "TFSA Investment", "type": "INVESTMENT", "last4": "8821", "balanceCents": 2341055, "availableCents": 2341055, "currency": "USD"}
+]

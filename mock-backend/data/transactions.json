@@ -1,0 +1,32 @@
+[
+  {"id": "txn-9", "accountId": "acct-1", "description": "Coffee Bar", "amountCents": -475, "postedAt": "2026-06-07T13:11:00Z", "category": "dining", "status": "POSTED", "reference": "REF-000009"},
+  {"id": "txn-8", "accountId": "acct-1", "description": "Paycheck - Acme Corp", "amountCents": 320000, "postedAt": "2026-06-05T08:00:00Z", "category": "income", "status": "POSTED", "reference": "REF-000008"},
+  {"id": "txn-6", "accountId": "acct-1", "description": "City Hydro", "amountCents": -14218, "postedAt": "2026-06-03T09:05:00Z", "category": "utilities", "status": "POSTED", "reference": "REF-000006"},
+  {"id": "txn-3", "accountId": "acct-1", "description": "Pharmacy Plus", "amountCents": -3240, "postedAt": "2026-05-29T16:22:00Z", "category": "health", "status": "POSTED", "reference": "REF-000003"},
+
+  {"id": "txn-5", "accountId": "acct-2", "description": "Transfer to Savings", "amountCents": 50000, "postedAt": "2026-06-01T07:30:00Z", "category": "transfer", "status": "POSTED", "reference": "REF-000005"},
+  {"id": "txn-2", "accountId": "acct-2", "description": "Interest Earned", "amountCents": 1263, "postedAt": "2026-05-31T00:00:00Z", "category": "interest", "status": "POSTED", "reference": "REF-000002"},
+  {"id": "txn-1", "accountId": "acct-2", "description": "Opening Deposit", "amountCents": 100000, "postedAt": "2026-05-01T09:00:00Z", "category": "transfer", "status": "POSTED", "reference": "REF-000001"},
+
+  {"id": "txn-11", "accountId": "acct-3", "description": "City Transit", "amountCents": -335, "postedAt": "2026-06-06T08:12:00Z", "category": "transport", "status": "POSTED", "reference": "REF-000011"},
+  {"id": "txn-7", "accountId": "acct-3", "description": "Grocery Mart", "amountCents": -8643, "postedAt": "2026-06-04T18:42:00Z", "category": "groceries", "status": "POSTED", "reference": "REF-000007"},
+  {"id": "txn-10", "accountId": "acct-3", "description": "Card Payment - Thank You", "amountCents": 25000, "postedAt": "2026-06-02T10:15:00Z", "category": "payment", "status": "POSTED", "reference": "REF-000010"},
+  {"id": "txn-4", "accountId": "acct-3", "description": "Streamflix", "amountCents": -1599, "postedAt": "2026-05-30T20:00:00Z", "category": "entertainment", "status": "POSTED", "reference": "REF-000004"},
+
+  {"id": "txn-114", "accountId": "acct-11", "description": "Corner Cafe", "amountCents": -345, "postedAt": "2026-06-08T07:48:00Z", "category": "dining", "status": "POSTED", "reference": "REF-000114"},
+  {"id": "txn-113", "accountId": "acct-11", "description": "Payroll - Northwind Ltd", "amountCents": 275000, "postedAt": "2026-06-06T08:00:00Z", "category": "income", "status": "POSTED", "reference": "REF-000113"},
+  {"id": "txn-109", "accountId": "acct-11", "description": "Rent Payment", "amountCents": -165000, "postedAt": "2026-05-29T09:00:00Z", "category": "housing", "status": "POSTED", "reference": "REF-000109"},
+  {"id": "txn-107", "accountId": "acct-11", "description": "Monthly Transit Pass", "amountCents": -12815, "postedAt": "2026-05-27T12:05:00Z", "category": "transport", "status": "POSTED", "reference": "REF-000107"},
+
+  {"id": "txn-111", "accountId": "acct-12", "description": "Interest Earned", "amountCents": 814, "postedAt": "2026-06-01T00:00:00Z", "category": "interest", "status": "POSTED", "reference": "REF-000111"},
+  {"id": "txn-106", "accountId": "acct-12", "description": "Transfer from Chequing", "amountCents": 30000, "postedAt": "2026-05-26T09:30:00Z", "category": "transfer", "status": "POSTED", "reference": "REF-000106"},
+  {"id": "txn-105", "accountId": "acct-12", "description": "Birthday Gift Deposit", "amountCents": 15000, "postedAt": "2026-04-26T14:10:00Z", "category": "transfer", "status": "POSTED", "reference": "REF-000105"},
+
+  {"id": "txn-112", "accountId": "acct-13", "description": "Online Marketplace", "amountCents": -6420, "postedAt": "2026-06-05T19:30:00Z", "category": "shopping", "status": "POSTED", "reference": "REF-000112"},
+  {"id": "txn-115", "accountId": "acct-13", "description": "Card Payment - Thank You", "amountCents": 15000, "postedAt": "2026-06-03T11:00:00Z", "category": "payment", "status": "POSTED", "reference": "REF-000115"},
+  {"id": "txn-110", "accountId": "acct-13", "description": "Gas Station", "amountCents": -7105, "postedAt": "2026-05-31T17:12:00Z", "category": "fuel", "status": "POSTED", "reference": "REF-000110"},
+
+  {"id": "txn-108", "accountId": "acct-14", "description": "TFSA Contribution", "amountCents": 20000, "postedAt": "2026-05-28T08:00:00Z", "category": "investment", "status": "POSTED", "reference": "REF-000108"},
+  {"id": "txn-104", "accountId": "acct-14", "description": "Dividend - Index Fund", "amountCents": 4127, "postedAt": "2026-05-15T00:00:00Z", "category": "investment", "status": "POSTED", "reference": "REF-000104"},
+  {"id": "txn-103", "accountId": "acct-14", "description": "Account Transfer In", "amountCents": 500000, "postedAt": "2026-04-28T08:00:00Z", "category": "transfer", "status": "POSTED", "reference": "REF-000103"}
+]

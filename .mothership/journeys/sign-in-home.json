@@ -1,0 +1,15 @@
+{
+  "name": "sign-in-home",
+  "demonstrates": "A customer signs in with the primary test account and lands on Home: the greeting by name, the total balance and the list of accounts.",
+  "stories": [],
+  "stop_on_failure": true,
+  "steps": [
+    {"action": "wait_for_element", "target": "Sign in"},
+    {"action": "type_text", "target": "Username", "text": "{{account.primary.username}}"},
+    {"action": "type_text", "target": "Password", "text": "{{account.primary.password}}"},
+    {"action": "tap", "target": "Sign in"},
+    {"action": "tap", "target": "Not Now", "optional": true, "timeout": 3},
+    {"action": "assert_text", "text": "Welcome", "timeout": 20},
+    {"action": "screenshot", "label": "home"}
+  ]
+}

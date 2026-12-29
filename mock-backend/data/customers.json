@@ -1,0 +1,16 @@
+[
+  {
+    "id": "cust-1001",
+    "username": "demo.user",
+    "password": "acme1001",
+    "displayName": "Demo User",
+    "segment": "PREMIER"
+  },
+  {
+    "id": "cust-1002",
+    "username": "bankuser.one",
+    "password": "acme1002",
+    "displayName": "Bankuser One",
+    "segment": "RETAIL"
+  }
+]
