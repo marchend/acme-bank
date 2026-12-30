@@ -74,7 +74,7 @@ private struct TransactionRow: View {
     let destination: TransactionRoute
 
     private var amount: String {
-        Money.format(cents: transaction.amountCents, currency: currency)
+        Money.format(cents: abs(transaction.amountCents), currency: currency)
     }
 
     private var day: String {
